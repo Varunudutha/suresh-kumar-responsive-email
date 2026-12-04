@@ -1,0 +1,20 @@
+{
+  "newsletter_bytes": 10302,
+  "sha256": "843a38422e934ba364d9bce45783c2db82f1d9e276aee4610d04d275ae384ccc",
+  "syntax_lxml_errors": {
+    "newsletter.html": [],
+    "CTA_PAGES/cashflow.html": [],
+    "CTA_PAGES/operations.html": [],
+    "CTA_PAGES/overview.html": [],
+    "CTA_PAGES/planning.html": []
+  },
+  "media_query_breakpoints_px": [
+    600,
+    480
+  ],
+  "script_tags": 0,
+  "external_stylesheet_tags": 0,
+  "flex_grid_declarations": 0,
+  "asset_original_bytes": 16192,
+  "asset_final_bytes": 9703
+}

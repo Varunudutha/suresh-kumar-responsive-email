@@ -1,0 +1,1436 @@
+[
+  {
+    "width": 320,
+    "version": "144.0.7559.96",
+    "device": "Linux desktop; emulated viewport; DPR 1",
+    "utc": "2026-12-04T11:11:46.892584+00:00",
+    "mode": "in-memory preview",
+    "status": "PASS",
+    "evidence": "evidence/chromium_320px.png",
+    "stacking": true,
+    "inside": true,
+    "link_checks": {
+      "Explore the review": {
+        "target": "CTA_PAGES/overview.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Cash flow checklist": {
+        "target": "CTA_PAGES/cashflow.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Operations checklist": {
+        "target": "CTA_PAGES/operations.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Planning checklist": {
+        "target": "CTA_PAGES/planning.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      }
+    },
+    "errors": [],
+    "viewport": 320,
+    "scrollWidth": 320,
+    "container": {
+      "x": 12,
+      "y": 24,
+      "w": 296,
+      "h": 1605,
+      "right": 308,
+      "bottom": 1629
+    },
+    "images": [
+      {
+        "alt": "Suresh Kumar Business Advisory",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 42,
+          "w": 240,
+          "h": 50,
+          "right": 270,
+          "bottom": 92
+        }
+      },
+      {
+        "alt": "Illustrated business dashboard with rising bars and a check mark.",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 308,
+          "w": 260,
+          "h": 130,
+          "right": 290,
+          "bottom": 438
+        }
+      },
+      {
+        "alt": "Cash flow clarity illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 534,
+          "w": 260,
+          "h": 130,
+          "right": 290,
+          "bottom": 664
+        }
+      },
+      {
+        "alt": "Simplify daily operations illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 861,
+          "w": 260,
+          "h": 130,
+          "right": 290,
+          "bottom": 991
+        }
+      },
+      {
+        "alt": "Plan the next quarter illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 1188,
+          "w": 260,
+          "h": 130,
+          "right": 290,
+          "bottom": 1318
+        }
+      }
+    ],
+    "rows": [
+      {
+        "image": {
+          "x": 30,
+          "y": 534,
+          "w": 260,
+          "h": 142,
+          "right": 290,
+          "bottom": 676
+        },
+        "copy": {
+          "x": 30,
+          "y": 676,
+          "w": 260,
+          "h": 147,
+          "right": 290,
+          "bottom": 823
+        },
+        "heading": "Cash flow clarity"
+      },
+      {
+        "image": {
+          "x": 30,
+          "y": 861,
+          "w": 260,
+          "h": 142,
+          "right": 290,
+          "bottom": 1003
+        },
+        "copy": {
+          "x": 30,
+          "y": 1003,
+          "w": 260,
+          "h": 147,
+          "right": 290,
+          "bottom": 1150
+        },
+        "heading": "Simplify daily operations"
+      },
+      {
+        "image": {
+          "x": 30,
+          "y": 1188,
+          "w": 260,
+          "h": 142,
+          "right": 290,
+          "bottom": 1330
+        },
+        "copy": {
+          "x": 30,
+          "y": 1330,
+          "w": 260,
+          "h": 124,
+          "right": 290,
+          "bottom": 1454
+        },
+        "heading": "Plan the next quarter"
+      }
+    ],
+    "heading": {
+      "x": 30,
+      "y": 143,
+      "w": 260,
+      "h": 70,
+      "right": 290,
+      "bottom": 213
+    },
+    "footer": {
+      "x": 12,
+      "y": 1474,
+      "w": 296,
+      "h": 125,
+      "right": 308,
+      "bottom": 1599
+    },
+    "links": [
+      {
+        "label": "Explore the review",
+        "href": "CTA_PAGES/overview.html",
+        "box": {
+          "x": 30,
+          "y": 454,
+          "w": 169.125,
+          "h": 38,
+          "right": 199.125,
+          "bottom": 492
+        }
+      },
+      {
+        "label": "Cash flow checklist",
+        "href": "CTA_PAGES/cashflow.html",
+        "box": {
+          "x": 30,
+          "y": 785,
+          "w": 175.640625,
+          "h": 38,
+          "right": 205.640625,
+          "bottom": 823
+        }
+      },
+      {
+        "label": "Operations checklist",
+        "href": "CTA_PAGES/operations.html",
+        "box": {
+          "x": 30,
+          "y": 1112,
+          "w": 183.71875,
+          "h": 38,
+          "right": 213.71875,
+          "bottom": 1150
+        }
+      },
+      {
+        "label": "Planning checklist",
+        "href": "CTA_PAGES/planning.html",
+        "box": {
+          "x": 30,
+          "y": 1416,
+          "w": 168.328125,
+          "h": 38,
+          "right": 198.328125,
+          "bottom": 1454
+        }
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "version": "144.0.7559.96",
+    "device": "Linux desktop; emulated viewport; DPR 1",
+    "utc": "2026-12-04T11:11:47.528891+00:00",
+    "mode": "in-memory preview",
+    "status": "PASS",
+    "evidence": "evidence/chromium_375px.png",
+    "stacking": true,
+    "inside": true,
+    "link_checks": {
+      "Explore the review": {
+        "target": "CTA_PAGES/overview.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Cash flow checklist": {
+        "target": "CTA_PAGES/cashflow.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Operations checklist": {
+        "target": "CTA_PAGES/operations.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Planning checklist": {
+        "target": "CTA_PAGES/planning.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      }
+    },
+    "errors": [],
+    "viewport": 375,
+    "scrollWidth": 375,
+    "container": {
+      "x": 12,
+      "y": 24,
+      "w": 351,
+      "h": 1692,
+      "right": 363,
+      "bottom": 1716
+    },
+    "images": [
+      {
+        "alt": "Suresh Kumar Business Advisory",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 42,
+          "w": 240,
+          "h": 50,
+          "right": 270,
+          "bottom": 92
+        }
+      },
+      {
+        "alt": "Illustrated business dashboard with rising bars and a check mark.",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 308,
+          "w": 315,
+          "h": 157.5,
+          "right": 345,
+          "bottom": 465.5
+        }
+      },
+      {
+        "alt": "Cash flow clarity illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 561.5,
+          "w": 315,
+          "h": 157.5,
+          "right": 345,
+          "bottom": 719
+        }
+      },
+      {
+        "alt": "Simplify daily operations illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 916,
+          "w": 315,
+          "h": 157.5,
+          "right": 345,
+          "bottom": 1073.5
+        }
+      },
+      {
+        "alt": "Plan the next quarter illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 1247.5,
+          "w": 315,
+          "h": 157.5,
+          "right": 345,
+          "bottom": 1405
+        }
+      }
+    ],
+    "rows": [
+      {
+        "image": {
+          "x": 30,
+          "y": 561.5,
+          "w": 315,
+          "h": 169.5,
+          "right": 345,
+          "bottom": 731
+        },
+        "copy": {
+          "x": 30,
+          "y": 731,
+          "w": 315,
+          "h": 147,
+          "right": 345,
+          "bottom": 878
+        },
+        "heading": "Cash flow clarity"
+      },
+      {
+        "image": {
+          "x": 30,
+          "y": 916,
+          "w": 315,
+          "h": 169.5,
+          "right": 345,
+          "bottom": 1085.5
+        },
+        "copy": {
+          "x": 30,
+          "y": 1085.5,
+          "w": 315,
+          "h": 124,
+          "right": 345,
+          "bottom": 1209.5
+        },
+        "heading": "Simplify daily operations"
+      },
+      {
+        "image": {
+          "x": 30,
+          "y": 1247.5,
+          "w": 315,
+          "h": 169.5,
+          "right": 345,
+          "bottom": 1417
+        },
+        "copy": {
+          "x": 30,
+          "y": 1417,
+          "w": 315,
+          "h": 124,
+          "right": 345,
+          "bottom": 1541
+        },
+        "heading": "Plan the next quarter"
+      }
+    ],
+    "heading": {
+      "x": 30,
+      "y": 143,
+      "w": 270,
+      "h": 70,
+      "right": 300,
+      "bottom": 213
+    },
+    "footer": {
+      "x": 12,
+      "y": 1561,
+      "w": 351,
+      "h": 125,
+      "right": 363,
+      "bottom": 1686
+    },
+    "links": [
+      {
+        "label": "Explore the review",
+        "href": "CTA_PAGES/overview.html",
+        "box": {
+          "x": 30,
+          "y": 481.5,
+          "w": 169.125,
+          "h": 38,
+          "right": 199.125,
+          "bottom": 519.5
+        }
+      },
+      {
+        "label": "Cash flow checklist",
+        "href": "CTA_PAGES/cashflow.html",
+        "box": {
+          "x": 30,
+          "y": 840,
+          "w": 175.640625,
+          "h": 38,
+          "right": 205.640625,
+          "bottom": 878
+        }
+      },
+      {
+        "label": "Operations checklist",
+        "href": "CTA_PAGES/operations.html",
+        "box": {
+          "x": 30,
+          "y": 1171.5,
+          "w": 183.71875,
+          "h": 38,
+          "right": 213.71875,
+          "bottom": 1209.5
+        }
+      },
+      {
+        "label": "Planning checklist",
+        "href": "CTA_PAGES/planning.html",
+        "box": {
+          "x": 30,
+          "y": 1503,
+          "w": 168.328125,
+          "h": 38,
+          "right": 198.328125,
+          "bottom": 1541
+        }
+      }
+    ]
+  },
+  {
+    "width": 480,
+    "version": "144.0.7559.96",
+    "device": "Linux desktop; emulated viewport; DPR 1",
+    "utc": "2026-12-04T11:11:48.146044+00:00",
+    "mode": "in-memory preview",
+    "status": "PASS",
+    "evidence": "evidence/chromium_480px.png",
+    "stacking": true,
+    "inside": true,
+    "link_checks": {
+      "Explore the review": {
+        "target": "CTA_PAGES/overview.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Cash flow checklist": {
+        "target": "CTA_PAGES/cashflow.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Operations checklist": {
+        "target": "CTA_PAGES/operations.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Planning checklist": {
+        "target": "CTA_PAGES/planning.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      }
+    },
+    "errors": [],
+    "viewport": 480,
+    "scrollWidth": 480,
+    "container": {
+      "x": 12,
+      "y": 24,
+      "w": 456,
+      "h": 1856,
+      "right": 468,
+      "bottom": 1880
+    },
+    "images": [
+      {
+        "alt": "Suresh Kumar Business Advisory",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 42,
+          "w": 240,
+          "h": 50,
+          "right": 270,
+          "bottom": 92
+        }
+      },
+      {
+        "alt": "Illustrated business dashboard with rising bars and a check mark.",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 285,
+          "w": 420,
+          "h": 210,
+          "right": 450,
+          "bottom": 495
+        }
+      },
+      {
+        "alt": "Cash flow clarity illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 591,
+          "w": 420,
+          "h": 210,
+          "right": 450,
+          "bottom": 801
+        }
+      },
+      {
+        "alt": "Simplify daily operations illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 975,
+          "w": 420,
+          "h": 210,
+          "right": 450,
+          "bottom": 1185
+        }
+      },
+      {
+        "alt": "Plan the next quarter illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 1359,
+          "w": 420,
+          "h": 210,
+          "right": 450,
+          "bottom": 1569
+        }
+      }
+    ],
+    "rows": [
+      {
+        "image": {
+          "x": 30,
+          "y": 591,
+          "w": 420,
+          "h": 222,
+          "right": 450,
+          "bottom": 813
+        },
+        "copy": {
+          "x": 30,
+          "y": 813,
+          "w": 420,
+          "h": 124,
+          "right": 450,
+          "bottom": 937
+        },
+        "heading": "Cash flow clarity"
+      },
+      {
+        "image": {
+          "x": 30,
+          "y": 975,
+          "w": 420,
+          "h": 222,
+          "right": 450,
+          "bottom": 1197
+        },
+        "copy": {
+          "x": 30,
+          "y": 1197,
+          "w": 420,
+          "h": 124,
+          "right": 450,
+          "bottom": 1321
+        },
+        "heading": "Simplify daily operations"
+      },
+      {
+        "image": {
+          "x": 30,
+          "y": 1359,
+          "w": 420,
+          "h": 222,
+          "right": 450,
+          "bottom": 1581
+        },
+        "copy": {
+          "x": 30,
+          "y": 1581,
+          "w": 420,
+          "h": 124,
+          "right": 450,
+          "bottom": 1705
+        },
+        "heading": "Plan the next quarter"
+      }
+    ],
+    "heading": {
+      "x": 30,
+      "y": 143,
+      "w": 270,
+      "h": 70,
+      "right": 300,
+      "bottom": 213
+    },
+    "footer": {
+      "x": 12,
+      "y": 1725,
+      "w": 456,
+      "h": 125,
+      "right": 468,
+      "bottom": 1850
+    },
+    "links": [
+      {
+        "label": "Explore the review",
+        "href": "CTA_PAGES/overview.html",
+        "box": {
+          "x": 30,
+          "y": 511,
+          "w": 169.125,
+          "h": 38,
+          "right": 199.125,
+          "bottom": 549
+        }
+      },
+      {
+        "label": "Cash flow checklist",
+        "href": "CTA_PAGES/cashflow.html",
+        "box": {
+          "x": 30,
+          "y": 899,
+          "w": 175.640625,
+          "h": 38,
+          "right": 205.640625,
+          "bottom": 937
+        }
+      },
+      {
+        "label": "Operations checklist",
+        "href": "CTA_PAGES/operations.html",
+        "box": {
+          "x": 30,
+          "y": 1283,
+          "w": 183.71875,
+          "h": 38,
+          "right": 213.71875,
+          "bottom": 1321
+        }
+      },
+      {
+        "label": "Planning checklist",
+        "href": "CTA_PAGES/planning.html",
+        "box": {
+          "x": 30,
+          "y": 1667,
+          "w": 168.328125,
+          "h": 38,
+          "right": 198.328125,
+          "bottom": 1705
+        }
+      }
+    ]
+  },
+  {
+    "width": 600,
+    "version": "144.0.7559.96",
+    "device": "Linux desktop; emulated viewport; DPR 1",
+    "utc": "2026-12-04T11:11:48.772505+00:00",
+    "mode": "in-memory preview",
+    "status": "PASS",
+    "evidence": "evidence/chromium_600px.png",
+    "stacking": true,
+    "inside": true,
+    "link_checks": {
+      "Explore the review": {
+        "target": "CTA_PAGES/overview.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Cash flow checklist": {
+        "target": "CTA_PAGES/cashflow.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Operations checklist": {
+        "target": "CTA_PAGES/operations.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Planning checklist": {
+        "target": "CTA_PAGES/planning.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      }
+    },
+    "errors": [],
+    "viewport": 600,
+    "scrollWidth": 600,
+    "container": {
+      "x": 12,
+      "y": 24,
+      "w": 576,
+      "h": 2027,
+      "right": 588,
+      "bottom": 2051
+    },
+    "images": [
+      {
+        "alt": "Suresh Kumar Business Advisory",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 42,
+          "w": 240,
+          "h": 50,
+          "right": 270,
+          "bottom": 92
+        }
+      },
+      {
+        "alt": "Illustrated business dashboard with rising bars and a check mark.",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 301,
+          "w": 540,
+          "h": 270,
+          "right": 570,
+          "bottom": 571
+        }
+      },
+      {
+        "alt": "Cash flow clarity illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 667,
+          "w": 540,
+          "h": 270,
+          "right": 570,
+          "bottom": 937
+        }
+      },
+      {
+        "alt": "Simplify daily operations illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 1109,
+          "w": 540,
+          "h": 270,
+          "right": 570,
+          "bottom": 1379
+        }
+      },
+      {
+        "alt": "Plan the next quarter illustration",
+        "loaded": true,
+        "box": {
+          "x": 30,
+          "y": 1528,
+          "w": 540,
+          "h": 270,
+          "right": 570,
+          "bottom": 1798
+        }
+      }
+    ],
+    "rows": [
+      {
+        "image": {
+          "x": 30,
+          "y": 667,
+          "w": 540,
+          "h": 282,
+          "right": 570,
+          "bottom": 949
+        },
+        "copy": {
+          "x": 30,
+          "y": 949,
+          "w": 540,
+          "h": 124,
+          "right": 570,
+          "bottom": 1073
+        },
+        "heading": "Cash flow clarity"
+      },
+      {
+        "image": {
+          "x": 30,
+          "y": 1109,
+          "w": 540,
+          "h": 282,
+          "right": 570,
+          "bottom": 1391
+        },
+        "copy": {
+          "x": 30,
+          "y": 1391,
+          "w": 540,
+          "h": 101,
+          "right": 570,
+          "bottom": 1492
+        },
+        "heading": "Simplify daily operations"
+      },
+      {
+        "image": {
+          "x": 30,
+          "y": 1528,
+          "w": 540,
+          "h": 282,
+          "right": 570,
+          "bottom": 1810
+        },
+        "copy": {
+          "x": 30,
+          "y": 1810,
+          "w": 540,
+          "h": 101,
+          "right": 570,
+          "bottom": 1911
+        },
+        "heading": "Plan the next quarter"
+      }
+    ],
+    "heading": {
+      "x": 30,
+      "y": 143,
+      "w": 450,
+      "h": 86,
+      "right": 480,
+      "bottom": 229
+    },
+    "footer": {
+      "x": 12,
+      "y": 1929,
+      "w": 576,
+      "h": 122,
+      "right": 588,
+      "bottom": 2051
+    },
+    "links": [
+      {
+        "label": "Explore the review",
+        "href": "CTA_PAGES/overview.html",
+        "box": {
+          "x": 30,
+          "y": 587,
+          "w": 169.125,
+          "h": 38,
+          "right": 199.125,
+          "bottom": 625
+        }
+      },
+      {
+        "label": "Cash flow checklist",
+        "href": "CTA_PAGES/cashflow.html",
+        "box": {
+          "x": 30,
+          "y": 1035,
+          "w": 175.640625,
+          "h": 38,
+          "right": 205.640625,
+          "bottom": 1073
+        }
+      },
+      {
+        "label": "Operations checklist",
+        "href": "CTA_PAGES/operations.html",
+        "box": {
+          "x": 30,
+          "y": 1454,
+          "w": 183.71875,
+          "h": 38,
+          "right": 213.71875,
+          "bottom": 1492
+        }
+      },
+      {
+        "label": "Planning checklist",
+        "href": "CTA_PAGES/planning.html",
+        "box": {
+          "x": 30,
+          "y": 1873,
+          "w": 168.328125,
+          "h": 38,
+          "right": 198.328125,
+          "bottom": 1911
+        }
+      }
+    ]
+  },
+  {
+    "width": 800,
+    "version": "144.0.7559.96",
+    "device": "Linux desktop; emulated viewport; DPR 1",
+    "utc": "2026-12-04T11:11:49.365583+00:00",
+    "mode": "in-memory preview",
+    "status": "PASS",
+    "evidence": "evidence/chromium_800px.png",
+    "stacking": true,
+    "inside": true,
+    "link_checks": {
+      "Explore the review": {
+        "target": "CTA_PAGES/overview.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Cash flow checklist": {
+        "target": "CTA_PAGES/cashflow.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Operations checklist": {
+        "target": "CTA_PAGES/operations.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Planning checklist": {
+        "target": "CTA_PAGES/planning.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      }
+    },
+    "errors": [],
+    "viewport": 800,
+    "scrollWidth": 800,
+    "container": {
+      "x": 100,
+      "y": 24,
+      "w": 600,
+      "h": 1233,
+      "right": 700,
+      "bottom": 1257
+    },
+    "images": [
+      {
+        "alt": "Suresh Kumar Business Advisory",
+        "loaded": true,
+        "box": {
+          "x": 124,
+          "y": 42,
+          "w": 240,
+          "h": 50,
+          "right": 364,
+          "bottom": 92
+        }
+      },
+      {
+        "alt": "Illustrated business dashboard with rising bars and a check mark.",
+        "loaded": true,
+        "box": {
+          "x": 124,
+          "y": 301,
+          "w": 552,
+          "h": 276,
+          "right": 676,
+          "bottom": 577
+        }
+      },
+      {
+        "alt": "Cash flow clarity illustration",
+        "loaded": true,
+        "box": {
+          "x": 124,
+          "y": 673,
+          "w": 178,
+          "h": 89,
+          "right": 302,
+          "bottom": 762
+        }
+      },
+      {
+        "alt": "Simplify daily operations illustration",
+        "loaded": true,
+        "box": {
+          "x": 124,
+          "y": 833,
+          "w": 178,
+          "h": 89,
+          "right": 302,
+          "bottom": 922
+        }
+      },
+      {
+        "alt": "Plan the next quarter illustration",
+        "loaded": true,
+        "box": {
+          "x": 124,
+          "y": 993,
+          "w": 178,
+          "h": 89,
+          "right": 302,
+          "bottom": 1082
+        }
+      }
+    ],
+    "rows": [
+      {
+        "image": {
+          "x": 124,
+          "y": 673,
+          "w": 198,
+          "h": 124,
+          "right": 322,
+          "bottom": 797
+        },
+        "copy": {
+          "x": 322,
+          "y": 673,
+          "w": 354,
+          "h": 124,
+          "right": 676,
+          "bottom": 797
+        },
+        "heading": "Cash flow clarity"
+      },
+      {
+        "image": {
+          "x": 124,
+          "y": 833,
+          "w": 198,
+          "h": 124,
+          "right": 322,
+          "bottom": 957
+        },
+        "copy": {
+          "x": 322,
+          "y": 833,
+          "w": 354,
+          "h": 124,
+          "right": 676,
+          "bottom": 957
+        },
+        "heading": "Simplify daily operations"
+      },
+      {
+        "image": {
+          "x": 124,
+          "y": 993,
+          "w": 198,
+          "h": 124,
+          "right": 322,
+          "bottom": 1117
+        },
+        "copy": {
+          "x": 322,
+          "y": 993,
+          "w": 354,
+          "h": 124,
+          "right": 676,
+          "bottom": 1117
+        },
+        "heading": "Plan the next quarter"
+      }
+    ],
+    "heading": {
+      "x": 124,
+      "y": 143,
+      "w": 450,
+      "h": 86,
+      "right": 574,
+      "bottom": 229
+    },
+    "footer": {
+      "x": 100,
+      "y": 1135,
+      "w": 600,
+      "h": 122,
+      "right": 700,
+      "bottom": 1257
+    },
+    "links": [
+      {
+        "label": "Explore the review",
+        "href": "CTA_PAGES/overview.html",
+        "box": {
+          "x": 124,
+          "y": 593,
+          "w": 169.125,
+          "h": 38,
+          "right": 293.125,
+          "bottom": 631
+        }
+      },
+      {
+        "label": "Cash flow checklist",
+        "href": "CTA_PAGES/cashflow.html",
+        "box": {
+          "x": 322,
+          "y": 759,
+          "w": 175.640625,
+          "h": 38,
+          "right": 497.640625,
+          "bottom": 797
+        }
+      },
+      {
+        "label": "Operations checklist",
+        "href": "CTA_PAGES/operations.html",
+        "box": {
+          "x": 322,
+          "y": 919,
+          "w": 183.71875,
+          "h": 38,
+          "right": 505.71875,
+          "bottom": 957
+        }
+      },
+      {
+        "label": "Planning checklist",
+        "href": "CTA_PAGES/planning.html",
+        "box": {
+          "x": 322,
+          "y": 1079,
+          "w": 168.328125,
+          "h": 38,
+          "right": 490.328125,
+          "bottom": 1117
+        }
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "version": "144.0.7559.96",
+    "device": "Linux desktop; emulated viewport; DPR 1",
+    "utc": "2026-12-04T11:11:49.994587+00:00",
+    "mode": "in-memory preview",
+    "status": "PASS",
+    "evidence": "evidence/chromium_1440px.png",
+    "stacking": true,
+    "inside": true,
+    "link_checks": {
+      "Explore the review": {
+        "target": "CTA_PAGES/overview.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Cash flow checklist": {
+        "target": "CTA_PAGES/cashflow.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Operations checklist": {
+        "target": "CTA_PAGES/operations.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      },
+      "Planning checklist": {
+        "target": "CTA_PAGES/planning.html",
+        "exists": true,
+        "matches_register": true,
+        "has_heading": true,
+        "destination_rendered": true
+      }
+    },
+    "errors": [],
+    "viewport": 1440,
+    "scrollWidth": 1440,
+    "container": {
+      "x": 420,
+      "y": 24,
+      "w": 600,
+      "h": 1233,
+      "right": 1020,
+      "bottom": 1257
+    },
+    "images": [
+      {
+        "alt": "Suresh Kumar Business Advisory",
+        "loaded": true,
+        "box": {
+          "x": 444,
+          "y": 42,
+          "w": 240,
+          "h": 50,
+          "right": 684,
+          "bottom": 92
+        }
+      },
+      {
+        "alt": "Illustrated business dashboard with rising bars and a check mark.",
+        "loaded": true,
+        "box": {
+          "x": 444,
+          "y": 301,
+          "w": 552,
+          "h": 276,
+          "right": 996,
+          "bottom": 577
+        }
+      },
+      {
+        "alt": "Cash flow clarity illustration",
+        "loaded": true,
+        "box": {
+          "x": 444,
+          "y": 673,
+          "w": 178,
+          "h": 89,
+          "right": 622,
+          "bottom": 762
+        }
+      },
+      {
+        "alt": "Simplify daily operations illustration",
+        "loaded": true,
+        "box": {
+          "x": 444,
+          "y": 833,
+          "w": 178,
+          "h": 89,
+          "right": 622,
+          "bottom": 922
+        }
+      },
+      {
+        "alt": "Plan the next quarter illustration",
+        "loaded": true,
+        "box": {
+          "x": 444,
+          "y": 993,
+          "w": 178,
+          "h": 89,
+          "right": 622,
+          "bottom": 1082
+        }
+      }
+    ],
+    "rows": [
+      {
+        "image": {
+          "x": 444,
+          "y": 673,
+          "w": 198,
+          "h": 124,
+          "right": 642,
+          "bottom": 797
+        },
+        "copy": {
+          "x": 642,
+          "y": 673,
+          "w": 354,
+          "h": 124,
+          "right": 996,
+          "bottom": 797
+        },
+        "heading": "Cash flow clarity"
+      },
+      {
+        "image": {
+          "x": 444,
+          "y": 833,
+          "w": 198,
+          "h": 124,
+          "right": 642,
+          "bottom": 957
+        },
+        "copy": {
+          "x": 642,
+          "y": 833,
+          "w": 354,
+          "h": 124,
+          "right": 996,
+          "bottom": 957
+        },
+        "heading": "Simplify daily operations"
+      },
+      {
+        "image": {
+          "x": 444,
+          "y": 993,
+          "w": 198,
+          "h": 124,
+          "right": 642,
+          "bottom": 1117
+        },
+        "copy": {
+          "x": 642,
+          "y": 993,
+          "w": 354,
+          "h": 124,
+          "right": 996,
+          "bottom": 1117
+        },
+        "heading": "Plan the next quarter"
+      }
+    ],
+    "heading": {
+      "x": 444,
+      "y": 143,
+      "w": 450,
+      "h": 86,
+      "right": 894,
+      "bottom": 229
+    },
+    "footer": {
+      "x": 420,
+      "y": 1135,
+      "w": 600,
+      "h": 122,
+      "right": 1020,
+      "bottom": 1257
+    },
+    "links": [
+      {
+        "label": "Explore the review",
+        "href": "CTA_PAGES/overview.html",
+        "box": {
+          "x": 444,
+          "y": 593,
+          "w": 169.125,
+          "h": 38,
+          "right": 613.125,
+          "bottom": 631
+        }
+      },
+      {
+        "label": "Cash flow checklist",
+        "href": "CTA_PAGES/cashflow.html",
+        "box": {
+          "x": 642,
+          "y": 759,
+          "w": 175.640625,
+          "h": 38,
+          "right": 817.640625,
+          "bottom": 797
+        }
+      },
+      {
+        "label": "Operations checklist",
+        "href": "CTA_PAGES/operations.html",
+        "box": {
+          "x": 642,
+          "y": 919,
+          "w": 183.71875,
+          "h": 38,
+          "right": 825.71875,
+          "bottom": 957
+        }
+      },
+      {
+        "label": "Planning checklist",
+        "href": "CTA_PAGES/planning.html",
+        "box": {
+          "x": 642,
+          "y": 1079,
+          "w": 168.328125,
+          "h": 38,
+          "right": 810.328125,
+          "bottom": 1117
+        }
+      }
+    ]
+  }
+]

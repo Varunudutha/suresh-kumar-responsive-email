@@ -1,0 +1,37 @@
+[
+  {
+    "file": "cashflow.png",
+    "original": 1930,
+    "final": 938,
+    "width": 720,
+    "height": 360
+  },
+  {
+    "file": "hero.png",
+    "original": 2703,
+    "final": 1530,
+    "width": 720,
+    "height": 360
+  },
+  {
+    "file": "logo.png",
+    "original": 6638,
+    "final": 4649,
+    "width": 480,
+    "height": 100
+  },
+  {
+    "file": "operations.png",
+    "original": 2776,
+    "final": 1613,
+    "width": 720,
+    "height": 360
+  },
+  {
+    "file": "planning.png",
+    "original": 2145,
+    "final": 973,
+    "width": 720,
+    "height": 360
+  }
+]
